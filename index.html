@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Solver Access Node</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<div class="terminal">
+    <h2>SOLVER ACCESS NODE</h2>
+
+    <input type="text" id="username" placeholder="Operator ID">
+    <input type="password" id="password" placeholder="Authorization Key">
+
+    <button onclick="login()">LOGIN</button>
+
+    <div class="progress-bar">
+        <div id="progress"></div>
+    </div>
+
+    <p id="message"></p>
+    <div id="logs"></div>
+</div>
+
+<!-- DASHBOARD -->
+<div id="dashboard" style="display:none;">
+    <h2>ABSOLUTE SOLVER INTERFACE</h2>
+
+    <div id="terminal-output"></div>
+
+    <div class="terminal-input">
+        <span>> </span>
+        <input type="text" id="commandInput" onkeydown="handleCommand(event)">
+    </div>
+
+    <!-- FILE VIEWER -->
+    <div id="file-viewer" style="display:none;">
+        <h3 id="file-title"></h3>
+        <div id="file-body"></div>
+        <button onclick="closeFile()">CLOSE</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
